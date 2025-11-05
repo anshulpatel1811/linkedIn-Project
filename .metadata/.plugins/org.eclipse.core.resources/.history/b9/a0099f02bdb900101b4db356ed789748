@@ -1,0 +1,5 @@
+package com.linkedin.connections_service.controller;
+
+public class ConnectionController {
+
+}

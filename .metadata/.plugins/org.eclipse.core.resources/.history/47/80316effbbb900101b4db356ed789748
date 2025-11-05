@@ -1,0 +1,5 @@
+package com.linkedin.connections_service.service;
+
+public class ConnectionService {
+
+}
